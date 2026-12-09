@@ -1,0 +1,7 @@
+node_modules/
+outputs/
+.venv/
+__pycache__/
+.venv-*/
+.verify*/
+.DS_Store

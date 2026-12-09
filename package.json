@@ -1,0 +1,41 @@
+{
+  "name": "photo-star",
+  "version": "0.1.0",
+  "description": "Photography direction, local reference selection, renderer handoff and layered finishing.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "exports": {
+    ".": "./lib/photostar/skill/index.mjs"
+  },
+  "imports": {
+    "#photo-star-skill": "./lib/photostar/skill/index.mjs"
+  },
+  "bin": {
+    "photo-star": "./scripts/photo-star-skill.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\" \"tools/photoshop-finishing/adapter.test.mjs\"",
+    "demo": "node examples/offline-demo.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "ag-psd": "34.2.4"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "tools",
+    "examples",
+    "tests",
+    "docs",
+    "third-party-licenses",
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "THIRD-PARTY-NOTICES.md",
+    "requirements.txt"
+  ]
+}

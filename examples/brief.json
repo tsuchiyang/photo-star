@@ -1,0 +1,10 @@
+{
+  "requestId": "paper-shapes",
+  "outputsRoot": "../outputs",
+  "request": {
+    "mode": "single",
+    "brief": "A still life of geometric paper shapes. Soft side light, negative space and a muted background.",
+    "aspectRatio": "4:5",
+    "renderer": "external"
+  }
+}
